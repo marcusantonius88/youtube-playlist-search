@@ -350,6 +350,21 @@ docker-compose up --build
 
 ---
 
+## 🤖 AI-Assisted Development
+
+This project was built using modern AI-assisted software development practices.
+
+| Category | Tool |
+| --- | --- |
+| IDE/Agent | VSCode with Codex |
+| Main Model | GPT-5.3 |
+| Strategic Support | ChatGPT (GPT-5.5) |
+| Methodology | Iterative Feature Development |
+
+The implementation was guided by a clear architectural direction, a modular monorepo structure, and a focused feature scope. AI assistance was used to accelerate implementation, refactoring, and problem solving. Because this repository does not currently rely on formal functional specifications or dedicated technical documentation artifacts, it is better described as an iterative, architecture-driven workflow rather than Spec-Driven Development (SDD).
+
+---
+
 ## 📜 License
 
 MIT
